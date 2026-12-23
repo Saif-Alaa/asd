@@ -250,3 +250,15 @@
 
 # cv2.waitKey(0)
 # cv2.destroyAllWindows()
+
+
+# Libraries
+# import cv2
+# import numpy as np
+# import imutils
+# import matplotlib.pyplot as plt
+# import scipy
+# import skimage
+
+# Install Libraries
+# pip install opencv-python numpy imutils matplotlib scipy scikit-image
